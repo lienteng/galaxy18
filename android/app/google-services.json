@@ -44,7 +44,25 @@
         }
       }
     },
-    
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687942210644:android:66ce5c9a973ea7717749c1",
+        "android_client_info": {
+          "package_name": "com.saranpol.galaxy18"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDLW2b-7K1cxgWQm3eqIBUafQu6BdQdTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
     {
       "client_info": {
         "mobilesdk_app_id": "1:687942210644:android:16886f6cda589b9c7749c1",
@@ -63,8 +81,26 @@
           "other_platform_oauth_client": []
         }
       }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687942210644:android:08dcc494a149d5097749c1",
+        "android_client_info": {
+          "package_name": "vip.galaxy18.app2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDLW2b-7K1cxgWQm3eqIBUafQu6BdQdTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
     }
-    
   ],
   "configuration_version": "1"
 }
