@@ -1,0 +1,1343 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "Company_User",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "accountType",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.headSaleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "agent.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.headSaleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.headSaleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "agent.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.headSaleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "user.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.headSaleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.headSaleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.headSaleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "user.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "user.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "agent.saleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "deviceSerial",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.headSaleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.headSaleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceName",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.headSaleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceSerial",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.headSaleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "user.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceName",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceSerial",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "user.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceName",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "location",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceName",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceSerial",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "manufacture",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "master.headSaleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "master.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "master.saleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "master.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceName",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "deviceSerial",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "posInterfaceID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "saleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "saleCompany.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "saleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "saleMaster.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "POS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "user.name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "registerDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "accountType",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "branchManagement.branchIDs",
+          "arrayConfig": "CONTAINS"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "headAgent.headSaleMaster.headMaster.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "status.isUser",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "headAgent.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "headMaster.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "headSaleCompany.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "status.isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "headMaster.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "headMaster.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "status.isSaleMaster",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "headSaleCompany.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "headSaleMaster.headMaster.userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "status.isAgent",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "status.isMaster",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isActive",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isAgent",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isHQ",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isHQ",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isHQ",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "userID",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isMaster",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isMaster",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isSaleCompany",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isSaleCompany",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isSaleCompany",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "userID",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isSaleMan",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isSaleMaster",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isSaleMaster",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "roleLevel",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "UserProfile",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "status.isUser",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "name",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

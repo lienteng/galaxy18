@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "687942210644",
+    "firebase_url": "https://sld-galaxy-default-rtdb.firebaseio.com",
+    "project_id": "sld-galaxy",
+    "storage_bucket": "sld-galaxy.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687942210644:android:fc01939b322520d27749c1",
+        "android_client_info": {
+          "package_name": "com.galaxy18.galaxy18"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDLW2b-7K1cxgWQm3eqIBUafQu6BdQdTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687942210644:android:4c9935780781e97c7749c1",
+        "android_client_info": {
+          "package_name": "com.galaxy18.v1p"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDLW2b-7K1cxgWQm3eqIBUafQu6BdQdTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687942210644:android:16886f6cda589b9c7749c1",
+        "android_client_info": {
+          "package_name": "vip.galaxy18.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDLW2b-7K1cxgWQm3eqIBUafQu6BdQdTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+    
+  ],
+  "configuration_version": "1"
+}

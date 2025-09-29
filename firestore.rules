@@ -1,0 +1,97 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+  		// roleLevel
+      // 99	Company
+      // 90	Sub Company
+      // 80	Sale Company
+      // 70	Master
+      // 65	Sub Master
+      // 60	Sale Master
+      // 50	Agent
+      // 40	Sub Agent
+      // 30	User
+  
+  	function isAuth() {
+      return request.auth != null;
+    }
+    function isOwner(userID) {
+      return isAuth() && request.auth.uid == userID;
+    }
+    function canChangeOnly(newData, oldData, keyList) {
+      return newData.diff(oldData).affectedKeys().hasOnly(keyList);
+    }
+    function isCompany() {
+    	return isAuth() && request.auth.token.roleLevel == 99;
+    }
+    
+    // Specific collection rules
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/Setting/CompanyPassword {
+        allow read, write: if isCompany();
+        allow read: if isAuth();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/UserProfile/{document=**}  {
+     allow read, write: if isAuth();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/POS/{document=**} {
+      allow read, write: if isAuth();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/HotNumber/{document=**} {
+      allow read, write: if isCompany();
+      allow read: if isAuth();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/Setting/CompanyDefaultSetting {
+    	allow read: if isAuth();
+      allow write: if isCompany();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/LuckyNumber/{document=**} {
+      allow read, write: if isAuth();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/Setting/CompanyAbout {
+      allow read: if isAuth();
+      allow write: if isCompany();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/POS_AuditLogs/{logId} {
+      allow read: if isAuth(); 
+      allow write: if isCompany();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/Setting/CompanyLimitQuotaTypeBE {
+      allow read: if isAuth();
+      allow write: if isCompany();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/Setting/CompanyLimitQuotaTypeGLX {
+      allow read: if isAuth();
+      allow write: if isCompany();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/Round/{document=**} {
+      allow read: if isAuth();
+      allow write: if isCompany();
+    }
+    
+    match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/Setting/CompanyRewardSetting {
+      allow read: if isAuth();
+      allow write: if isCompany();
+    }
+
+		match /Company_glx18/f1okLc9TY0ZVpUaMOFvu/Levels/{document=**} {
+      allow read: if isAuth();
+      allow write: if isAuth();
+    }
+    
+    // Default rule - must come last
+    match /{document=**} {
+      allow read, write: if isAuth();
+    }
+  }
+}

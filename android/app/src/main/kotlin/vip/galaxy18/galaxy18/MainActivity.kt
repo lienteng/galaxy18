@@ -1,0 +1,5 @@
+package com.galaxy18.galaxy18
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
